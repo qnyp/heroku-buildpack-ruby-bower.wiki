@@ -1,6 +1,6 @@
-# heroku-buildpack-ruby-bower
+## heroku-buildpack-ruby-bower
 
-## Usage
+### Usage
 
 Set `BUILDPACK_URL` for your Heroku app (`#run-bower` means `run-bower` branch).
 
