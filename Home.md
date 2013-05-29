@@ -1,4 +1,4 @@
-# Home
+# heroku-buildpack-ruby-bower
 
 ## Usage
 
@@ -19,11 +19,12 @@ $ git push heroku master
 (snip)
        Your bundle is complete! It was installed into ./vendor/bundle
        Cleaning up the bundler cache.
-       npm http GET http://heroku-buildpack-ruby-bower.s3.amazonaws.com/bower-0.9.2.tgz
-(snip)
-       bower fetching jquery
+-----> Using bower version: 0.9.2
+-----> Installing JavaScript dependencies using bower 0.9.2
+       bower cloning git://github.com/components/jquery.git
+       bower caching git://github.com/components/jquery.git
 (snip)
 ```
 
 This buildpack installs node and bower after bundling gems.
-Then installs JavaScript packages by `bower install`.
+Then installs JavaScript packages by running `bower install`.
