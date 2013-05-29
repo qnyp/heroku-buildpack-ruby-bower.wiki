@@ -25,5 +25,5 @@ $ git push heroku master
 (snip)
 ```
 
-This buildpack installs node and bower after bundle gems.
+This buildpack installs node and bower after bundling gems.
 Then installs JavaScript packages by `bower install`.
