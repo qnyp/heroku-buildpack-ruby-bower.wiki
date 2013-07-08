@@ -28,3 +28,8 @@ $ git push heroku master
 
 This buildpack installs node and bower after bundling gems.
 Then installs JavaScript packages by running `bower install`.
+
+### Histroy
+
+#### 2013-07-08 (b09f13c)
+* Update to bower 0.10.0. (juno)
