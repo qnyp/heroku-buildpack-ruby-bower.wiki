@@ -40,7 +40,7 @@ Then installs JavaScript packages by running `bower install`.
 #### 2013-08-11
 * [#8](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/8) Update to bower 1.1.2. (juno)
 
-#### 2013-07-23 (9dc149a805476e8ec2a6f173dcd9dd69b2b2a9db)
+#### 2013-07-23
 * [#7](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/7) Update to bower 1.0.0. (juno)
    * Change from `component.json` to `bower.json`
    * `bower.json` requires `name` option
