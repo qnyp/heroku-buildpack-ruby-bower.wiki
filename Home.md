@@ -31,6 +31,9 @@ Then installs JavaScript packages by running `bower install`.
 
 ### Histroy
 
+#### 2013-10-24
+* [#14](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/14) Update bower to 1.2.7. (juno)
+
 #### 2013-09-18
 * [#13](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/13) Caching bower packages and registry. (hanachin)
 
