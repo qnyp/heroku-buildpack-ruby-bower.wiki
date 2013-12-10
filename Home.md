@@ -34,9 +34,9 @@ Then installs JavaScript packages by running `bower install`.
 #### 2013-12-10
 
 * Updated bower to 1.2.8. (juno)
-* #15 Updated heroku-buildpack-ruby to v84. (aitherios)
-* #16 Updated nodejs binary to v0.10.21 (aitherios)
-* #18 Removed repetitive bower version message on deploy. (aitherios)
+* [#15](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/15) Updated heroku-buildpack-ruby to v84. (aitherios)
+* [#16](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/16) Updated nodejs binary to v0.10.21 (aitherios)
+* [#18](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/18) Removed repetitive bower version message on deploy. (aitherios)
 
 #### 2013-10-24
 * [#14](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/14) Update bower to 1.2.7. (juno)
