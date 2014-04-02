@@ -4,35 +4,49 @@
 
 Set `BUILDPACK_URL` for your Heroku app (`#run-bower` means `run-bower` branch).
 
-```shell
+```console
 $ heroku config:set \
   BUILDPACK_URL='git://github.com/qnyp/heroku-buildpack-ruby-bower.git#run-bower'
 ```
 
 And push to deployment.
 
-```shell
+```console
 $ git push heroku master
 (snip)
 -----> Fetching custom git buildpack... done
 -----> Ruby/Rails app detected
 (snip)
-       Your bundle is complete! It was installed into ./vendor/bundle
-       Cleaning up the bundler cache.
------> Using bower version: 1.0.0
------> Installing JavaScript dependencies using bower 1.0.0
+-----> Using bower version: 1.3.1
+-----> Installing JavaScript dependencies using bower 1.3.1
        bower jquery#1.9.1          not-cached git://github.com/components/jquery.git#1.9.1
-       bower jquery#1.9.1             resolve git://github.com/components/jquery.git#1.9.1
  (snip)
 ```
 
 This buildpack installs node and bower after bundling gems.
 Then installs JavaScript packages by running `bower install`.
 
+### Specify Bower version
+
+You can specify bower version to install via `BOWER_VERSION` config var.
+
+```console
+$ heroku config:set BOWER_VERSION=1.3.1
+```
+
+The versions you can specify:
+
+* `1.3.1-patched` (default) - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933 .
+* `1.2.8-patched` - Patched 1.2.8 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/neoziro/bower/tree/v1.2.8-patched
+* `0.9.2` to `1.3.1`
+
+Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.com/
+
 ### Histroy
 
 #### 2014-04-02
 * Updated heroku-buildpack-ruby (upstream) to [v112](https://github.com/heroku/heroku-buildpack-ruby/blob/master/CHANGELOG.md#v112-3272014). (juno)
+* [#22](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/22) Added support to specify bower version. (juno)
 
 #### 2014-03-27
 * Updated heroku-buildpack-ruby to v111. (juno)
