@@ -36,7 +36,7 @@ $ heroku config:set BOWER_VERSION=1.3.1
 
 The versions you can specify:
 
-* `1.3.1-patched` (default) - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933 .
+* `1.3.1-patched` (default) - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933
 * `1.2.8-patched` - Patched 1.2.8 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/neoziro/bower/tree/v1.2.8-patched
 * `0.9.2` to `1.3.1`
 
