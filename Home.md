@@ -31,6 +31,9 @@ Then installs JavaScript packages by running `bower install`.
 
 ### Histroy
 
+#### 2014-04-02
+* Updated heroku-buildpack-ruby (upstream) to [v112](https://github.com/heroku/heroku-buildpack-ruby/blob/master/CHANGELOG.md#v112-3272014). (juno)
+
 #### 2014-03-27
 * Updated heroku-buildpack-ruby to v111. (juno)
 * Updated bower to v1.3.1. (juno)
