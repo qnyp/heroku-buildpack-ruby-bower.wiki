@@ -31,19 +31,21 @@ Then installs JavaScript packages by running `bower install`.
 You can specify bower version to install via `BOWER_VERSION` config var.
 
 ```console
-$ heroku config:set BOWER_VERSION=1.3.1
+$ heroku config:set BOWER_VERSION=1.3.2
 ```
 
 The versions you can specify:
 
+* `0.9.2` to `1.3.2`
 * `1.3.1-patched` (default) - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933
 * `1.2.8-patched` - Patched 1.2.8 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/neoziro/bower/tree/v1.2.8-patched
-* `0.9.2` to `1.3.1`
 
 Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.com/
 
 ### Histroy
 
+#### 2014-04-08
+* [#23](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/23) Updated bower to v1.3.2. (juno)
 #### 2014-04-02
 * Updated heroku-buildpack-ruby (upstream) to [v112](https://github.com/heroku/heroku-buildpack-ruby/blob/master/CHANGELOG.md#v112-3272014). (juno)
 * [#22](https://github.com/qnyp/heroku-buildpack-ruby-bower/pull/22) Added support to specify bower version. (juno)
