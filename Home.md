@@ -17,8 +17,8 @@ $ git push heroku master
 -----> Fetching custom git buildpack... done
 -----> Ruby/Rails app detected
 (snip)
------> Using bower version: 1.3.9
------> Installing JavaScript dependencies using bower 1.3.9
+-----> Using bower version: 1.3.12
+-----> Installing JavaScript dependencies using bower 1.3.12
        bower jquery#1.9.1          not-cached git://github.com/components/jquery.git#1.9.1
  (snip)
 ```
@@ -36,13 +36,17 @@ $ heroku config:set BOWER_VERSION=1.3.3
 
 The versions you can specify:
 
-* `0.9.2` to `1.3.9`(default)
+* `0.9.2` to `1.3.12`(default)
 * `1.3.1-patched` - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933
 * `1.2.8-patched` - Patched 1.2.8 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/neoziro/bower/tree/v1.2.8-patched
 
 Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.com/
 
 ### Histroy
+
+#### 2014-10-23
+* Updated bower to v1.3.12. (juno)
+* Updated heroku-buildpack-ruby (upstream) to [v127](https://github.com/heroku/heroku-buildpack-ruby/blob/master/CHANGELOG.md#v126-842014). (juno)
 
 #### 2014-08-08
 * Updated bower to v1.3.9. (juno)
