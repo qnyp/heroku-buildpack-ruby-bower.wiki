@@ -36,13 +36,17 @@ $ heroku config:set BOWER_VERSION=1.3.3
 
 The versions you can specify:
 
-* `0.9.2` to `1.3.12`(default)
+* `0.9.2` to `1.5.1`(default)
 * `1.3.1-patched` - Patched 1.3.1 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/qnyp/bower/tree/v1.3.1-patched-for-issue-933
 * `1.2.8-patched` - Patched 1.2.8 to resolve https://github.com/bower/bower/issues/933. Source tree is https://github.com/neoziro/bower/tree/v1.2.8-patched
 
 Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.com/
 
 ### Histroy
+
+#### 2015-08-24
+* Updated bower to v1.5.1. (juno)
+* Updated heroku-buildpack-ruby (upstream) to latest master. (juno)
 
 #### 2015-05-20
 * Updated heroku-buildpack-ruby (upstream) to [v138](https://github.com/heroku/heroku-buildpack-ruby/blob/master/CHANGELOG.md#v138-5192015). (juno)
