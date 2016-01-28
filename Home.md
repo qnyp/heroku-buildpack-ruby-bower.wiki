@@ -46,6 +46,7 @@ Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.
 
 #### 2016-02-28
 * Updated bower to [v1.7.6](https://github.com/bower/bower/blob/master/CHANGELOG.md#176---2015-01-27). (juno)
+
 #### 2016-01-23
 * Reverted bower v1.7.4. (juno) https://github.com/qnyp/heroku-buildpack-ruby-bower/commit/d2a486428b82874d0555dcd7251055b2d1b7e301#commitcomment-15619931
 
