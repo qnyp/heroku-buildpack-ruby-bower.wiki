@@ -1,5 +1,16 @@
 ## heroku-buildpack-ruby-bower
 
+### NOTICE
+**THIS BUILDPACK IS DEPRECATED**
+
+Now, you can setting up multi-buildpack to use npm packages with default `heroku-buildpack-ruby` buildpack.
+
+See also:
+- [Using Multiple Buildpacks for an App | Heroku Dev Center](https://devcenter.heroku.com/articles/using-multiple-buildpacks-for-an-app)
+- [Heroku Node.js Support | Heroku Dev Center](https://devcenter.heroku.com/articles/nodejs-support)
+
+----
+
 ### Usage
 
 Set `BUILDPACK_URL` for your Heroku app (`#run-bower` means `run-bower` branch).
@@ -43,6 +54,9 @@ The versions you can specify:
 Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.com/
 
 ### Histroy
+
+#### 2016-11-16
+* Updated heroku-buildpack-ruby (upstream) to [v147](https://github.com/heroku/heroku-buildpack-ruby/blob/v147/CHANGELOG.md#v147-11152016). (juno)
 
 #### 2016-03-24
 * Updated heroku-buildpack-ruby (upstream) to [v146](https://github.com/qnyp/heroku-buildpack-ruby-bower/blob/run-bower/CHANGELOG.md#v146-03232016). (juno)
