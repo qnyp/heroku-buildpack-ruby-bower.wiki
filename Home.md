@@ -3,7 +3,7 @@
 ### NOTICE
 **THIS BUILDPACK IS DEPRECATED**
 
-Now, you can setting up multi-buildpack to use npm packages with default `heroku-buildpack-ruby` buildpack.
+You can setting up multi-buildpack to use npm packages with default `heroku-buildpack-ruby` buildpack.
 
 See also:
 - [Using Multiple Buildpacks for an App | Heroku Dev Center](https://devcenter.heroku.com/articles/using-multiple-buildpacks-for-an-app)
