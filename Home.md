@@ -55,6 +55,9 @@ Full listing: http://heroku-buildpack-ruby-bower.s3-website-us-east-1.amazonaws.
 
 ### Histroy
 
+#### 2017-01-17
+* Updated heroku-buildpack-ruby (upstream) to [v151](https://github.com/heroku/heroku-buildpack-ruby/blob/v151/CHANGELOG.md#v151-01162016). (juno)
+
 #### 2016-12-24
 * Updated heroku-buildpack-ruby (upstream) to [v150](https://github.com/heroku/heroku-buildpack-ruby/blob/v150/CHANGELOG.md#v150-12232016). (juno)
 
